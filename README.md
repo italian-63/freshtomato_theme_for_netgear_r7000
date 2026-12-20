@@ -9,7 +9,8 @@ Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cya
 ## Preview
 
 *(Upload your screenshots to a `screenshots/` folder in this repository and update the filenames below)*
-![Status Overview](overview.png)
+<img width="1501" height="789" alt="overview png" src="https://github.com/user-attachments/assets/f835be0a-ea61-4863-ae05-c02bffee8c4b" />
+
 ![Wireless & Network](screenshots/wireless.png)
 
 ## Key Features
