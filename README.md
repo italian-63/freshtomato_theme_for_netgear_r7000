@@ -17,13 +17,14 @@ Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cya
 ### 🎨 Modern Layout & Top Dock Navigation
 - **Sticky Top Dock Header:** Replaces the classic left-hand sidebar with a modern, sticky top navigation bar featuring quick-access system buttons (*About*, *Reboot*, *Halt*, *Logout*).
 - **Dark Cyber Palette:** Deep slate background (`#16191e`) paired with Cyan (`#06b6d4`) and Amber (`#f59e0b`) accents for high contrast and reduced eye strain.
-- **Digital LED Clock & Uptime:** Styled monospace readouts for System Time and Uptime on the Status Overview page.
-
 ### 📊 Interactive Hardware Gauges & Status Enhancements
 - **24-Segment Circular LED Gauges:** Replaces standard progress bars with custom SVG circular LED rings for **CPU Usage**, **CPU Temperature**, **Memory (RAM)**, and **NVRAM Storage**, dynamically changing color based on load thresholds.
-- **Public WAN IP Detection:** Automatically fetches and displays your external WAN IP directly inside the WAN status card.
+
+- **Digital LED Clock & Uptime:** Styled monospace readouts for System Time and Uptime on the Status Overview page.
+
 
 <img width="1497" height="632" alt="Screenshot 2026-12-20 203539" src="https://github.com/user-attachments/assets/63fd11ba-8e9f-4fe7-bc6c-6a3c0fb3aa6d" />
+- **Public WAN IP Detection:** Automatically fetches and displays your external WAN IP directly inside the WAN status card.
 
 - **Band-Specific Wireless Cards:** Automatically detects 2.4 GHz and 5 GHz wireless sections, applying custom SVG icons and a dedicated **5G** badge.
 - **Wireless Temperature Alignment:** Fixes multi-radio temperature layout (`eth1` / `eth2`) for cleaner readability.
