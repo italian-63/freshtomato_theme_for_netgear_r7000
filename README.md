@@ -7,6 +7,7 @@ A modern dark UI overhaul and functional enhancement mod for **FreshTomato** fir
 Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cyan/amber stylesheet (`custom.css`) with a non-invasive JavaScript DOM patch (`tomato.js`) to modernize navigation, add circular LED hardware gauges, and introduce quality-of-life tools.
 
 ## Preview
+## Key Features
 ### 🎨 Modern Layout & Top Dock Navigation
 - **Sticky Top Dock Header:** Replaces the classic left-hand sidebar with a modern, sticky top navigation bar featuring quick-access system buttons (*About*, *Reboot*, *Halt*, *Logout*).
 *(Upload your screenshots to a `screenshots/` folder in this repository and update the filenames below)*
@@ -18,7 +19,7 @@ Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cya
 
 
 
-## Key Features
+
 
 
 
