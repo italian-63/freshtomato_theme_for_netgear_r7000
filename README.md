@@ -7,19 +7,19 @@ A modern dark UI overhaul and functional enhancement mod for **FreshTomato** fir
 Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cyan/amber stylesheet (`custom.css`) with a non-invasive JavaScript DOM patch (`tomato.js`) to modernize navigation, add circular LED hardware gauges, and introduce quality-of-life tools.
 
 ## Preview
-
-*(Upload your screenshots to a `screenshots/` folder in this repository and update the filenames below)*
-<img width="1501" height="789" alt="overview png" src="https://github.com/user-attachments/assets/f835be0a-ea61-4863-ae05-c02bffee8c4b" />
-
-
-## Key Features
-
 ### 🎨 Modern Layout & Top Dock Navigation
 - **Sticky Top Dock Header:** Replaces the classic left-hand sidebar with a modern, sticky top navigation bar featuring quick-access system buttons (*About*, *Reboot*, *Halt*, *Logout*).
+*(Upload your screenshots to a `screenshots/` folder in this repository and update the filenames below)*
+<img width="1501" height="789" alt="overview png" src="https://github.com/user-attachments/assets/f835be0a-ea61-4863-ae05-c02bffee8c4b" />
 - **Dark Cyber Palette:** Deep slate background (`#16191e`) paired with Cyan (`#06b6d4`) and Amber (`#f59e0b`) accents for high contrast and reduced eye strain.
 ### 📊 Interactive Hardware Gauges & Status Enhancements
 - **24-Segment Circular LED Gauges:** Replaces standard progress bars with custom SVG circular LED rings for **CPU Usage**, **CPU Temperature**, **Memory (RAM)**, and **NVRAM Storage**, dynamically changing color based on load thresholds.
 - **Digital LED Clock & Uptime:** Styled monospace readouts for System Time and Uptime on the Status Overview page.
+
+
+
+## Key Features
+
 
 
 
