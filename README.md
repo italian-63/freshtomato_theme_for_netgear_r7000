@@ -29,7 +29,8 @@ Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cya
 **Public WAN IP Detection:** Automatically fetches and displays your external WAN IP directly inside the WAN status card.
 
 - **Band-Specific Wireless Cards:** applying custom SVG icons and a dedicated **5G** badge.
-- - <img width="1521" height="423" alt="Screenshot 2026-12-20 210200" src="https://github.com/user-attachments/assets/9eaee194-82b1-4dbe-81b3-49f0afd9090d" /><img width="1501" height="417" alt="Screenshot 2026-12-20 210216" src="https://github.com/user-attachments/assets/8a6f2b77-1bb8-450d-8ee4-0a379fa8b656" />
+- - <img width="1521" height="423" alt="Screenshot 2026-12-20 210200" src="https://github.com/user-attachments/assets/9eaee194-82b1-4dbe-81b3-49f0afd9090d" />
+- - <img width="1501" height="417" alt="Screenshot 2026-12-20 210216" src="https://github.com/user-attachments/assets/8a6f2b77-1bb8-450d-8ee4-0a379fa8b656" />
 
 
 ### 🛠️ Extra Tools & Utilities
