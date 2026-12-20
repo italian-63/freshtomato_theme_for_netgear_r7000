@@ -31,6 +31,9 @@ Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cya
 - **Wireless Temperature Alignment:** Fixes multi-radio temperature layout (`eth1` / `eth2`) for cleaner readability.
 
 ### 🛠️ Extra Tools & Utilities
+
+<img width="1552" height="558" alt="Screenshot 2026-12-20 204836" src="https://github.com/user-attachments/assets/28b0d755-2b36-4943-920d-3be935c62442" />
+
 - **One-Click Clear Log:** Adds a **Clear Log** button directly to the *Status -> Logs* page to flush `/var/log/messages` without using SSH.
 - **Tools Menu Shortcuts:** Adds a quick **Speedtest** shortcut directly into the *Tools* submenu.
 - **Color-Coded System Logs:** Highlights errors, warnings, notices, and info messages in distinct colors for faster troubleshooting.
