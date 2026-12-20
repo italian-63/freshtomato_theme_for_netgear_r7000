@@ -36,13 +36,12 @@ Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cya
 ### 🛠️ Extra Tools & Utilities
 
 <img width="1552" height="558" alt="Screenshot 2026-12-20 204836" src="https://github.com/user-attachments/assets/28b0d755-2b36-4943-920d-3be935c62442" />
-
+- **Color-Coded System Logs:** Highlights errors, warnings, notices, and info messages in distinct colors for faster troubleshooting.
 - **One-Click Clear Log:** Adds a **Clear Log** button directly to the *Status -> Logs* page to flush `/var/log/messages` without using SSH.
 - **Tools Menu Shortcuts:** Adds a quick **Speedtest** shortcut directly into the *Tools* submenu.
 
 <img width="1491" height="116" alt="Screenshot 2026-12-20 205823" src="https://github.com/user-attachments/assets/0387026a-798b-4e14-a29a-e7102a14cf29" />
 
-- **Color-Coded System Logs:** Highlights errors, warnings, notices, and info messages in distinct colors for faster troubleshooting.
 
 ## Compatibility
 
