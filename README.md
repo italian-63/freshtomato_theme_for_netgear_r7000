@@ -1,2 +1,65 @@
 # freshtomato_theme_for_netgear_r7000
 My personal theme
+# Top Bar Dock Pro (v10.47) - FreshTomato Theme & UI Mod
+
+A modern dark UI overhaul and functional enhancement mod for **FreshTomato** firmware, designed and tested on the **Netgear Nighthawk R7000**.
+
+Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cyan/amber stylesheet (`custom.css`) with a non-invasive JavaScript DOM patch (`tomato.js`) to modernize navigation, add circular LED hardware gauges, and introduce quality-of-life tools.
+
+## Preview
+
+*(Upload your screenshots to a `screenshots/` folder in this repository and update the filenames below)*
+![Status Overview](screenshots/overview.png)
+![Wireless & Network](screenshots/wireless.png)
+
+## Key Features
+
+### 🎨 Modern Layout & Top Dock Navigation
+- **Sticky Top Dock Header:** Replaces the classic left-hand sidebar with a modern, sticky top navigation bar featuring quick-access system buttons (*About*, *Reboot*, *Halt*, *Logout*).
+- **Dark Cyber Palette:** Deep slate background (`#16191e`) paired with Cyan (`#06b6d4`) and Amber (`#f59e0b`) accents for high contrast and reduced eye strain.
+- **Digital LED Clock & Uptime:** Styled monospace readouts for System Time and Uptime on the Status Overview page.
+
+### 📊 Interactive Hardware Gauges & Status Enhancements
+- **24-Segment Circular LED Gauges:** Replaces standard progress bars with custom SVG circular LED rings for **CPU Usage**, **CPU Temperature**, **Memory (RAM)**, and **NVRAM Storage**, dynamically changing color based on load thresholds.
+- **Public WAN IP Detection:** Automatically fetches and displays your external WAN IP directly inside the WAN status card.
+- **Band-Specific Wireless Cards:** Automatically detects 2.4 GHz and 5 GHz wireless sections, applying custom SVG icons and a dedicated **5G** badge.
+- **Wireless Temperature Alignment:** Fixes multi-radio temperature layout (`eth1` / `eth2`) for cleaner readability.
+
+### 🛠️ Extra Tools & Utilities
+- **One-Click Clear Log:** Adds a **Clear Log** button directly to the *Status -> Logs* page to flush `/var/log/messages` without using SSH.
+- **Tools Menu Shortcuts:** Adds a quick **Speedtest** shortcut directly into the *Tools* submenu.
+- **Color-Coded System Logs:** Highlights errors, warnings, notices, and info messages in distinct colors for faster troubleshooting.
+
+## Compatibility
+
+- **Tested Hardware:** Netgear Nighthawk R7000
+- **Firmware:** FreshTomato ARM
+- *Note: Compatible with other FreshTomato routers, though spacing and radio detection (`eth1`/`eth2`) are optimized for the R7000.*
+
+## Installation
+
+### Method 1: Persistent Installation via FreshTomato Web UI (Recommended)
+This method ensures the theme automatically reapplies after every router reboot.
+
+1. Log in to your **FreshTomato** web interface.
+2. Go to **Administration** -> **Admin Access**.
+3. Under **Color Scheme**, select **Custom (ext/custom.css)** and click **Save** at the bottom.
+4. Go to **Administration** -> **Scripts** -> **Init**.
+5. Copy and paste the entire installation script from [`install.sh`](install.sh) (the script that creates `/var/wwwext/custom.css`, patches `/var/wwwext/tomato.js`, and mounts it).
+6. Click **Save**, then **Reboot** your router (or run the script once via SSH/System Command to apply immediately).
+7. Hard-refresh your browser (`Ctrl + F5` or `Cmd + Shift + R`).
+
+### Method 2: Quick Test via SSH
+1. Connect to your router via SSH.
+2. Paste and run the installation script directly in the terminal.
+3. Make sure **Custom (ext/custom.css)** is selected under **Administration** -> **Admin Access**.
+4. Refresh your browser (`Ctrl + F5`).
+
+## Credits & Author
+
+- **Created by:** [Italian63](https://github.com)
+- **Target Firmware:** [FreshTomato](https://freshtomato.org)
+
+## License
+
+This project is licensed under the GNU General Public License v2.0 - see the [LICENSE](LICENSE) file for details.
