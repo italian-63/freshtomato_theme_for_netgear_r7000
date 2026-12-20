@@ -19,8 +19,9 @@ Unlike standard CSS-only themes, **Top Bar Dock Pro** combines a custom dark/cya
 - **Dark Cyber Palette:** Deep slate background (`#16191e`) paired with Cyan (`#06b6d4`) and Amber (`#f59e0b`) accents for high contrast and reduced eye strain.
 ### 📊 Interactive Hardware Gauges & Status Enhancements
 - **24-Segment Circular LED Gauges:** Replaces standard progress bars with custom SVG circular LED rings for **CPU Usage**, **CPU Temperature**, **Memory (RAM)**, and **NVRAM Storage**, dynamically changing color based on load thresholds.
-
 - **Digital LED Clock & Uptime:** Styled monospace readouts for System Time and Uptime on the Status Overview page.
+
+
 
 
 <img width="1497" height="632" alt="Screenshot 2026-12-20 203539" src="https://github.com/user-attachments/assets/63fd11ba-8e9f-4fe7-bc6c-6a3c0fb3aa6d" />
